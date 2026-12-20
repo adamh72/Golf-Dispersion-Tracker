@@ -1,0 +1,18 @@
+{
+  "name": "Beerwah Golf Dispersion Tracker",
+  "short_name": "Beerwah Golf",
+  "description": "Fast on-course shot dispersion tracker for Beerwah Golf Club (Blue & White tees).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1110",
+  "theme_color": "#14532D",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

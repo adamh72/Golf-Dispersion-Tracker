@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#14532D" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Beerwah Dispersion" />
+  <meta name="description" content="Fast mobile golf shot dispersion tracker for Beerwah Golf Club (Blue & White tees). Track tee shots and Par 4/5 2nd shots with start line, curve, strike, and outcome analytics." />
+  <title>Beerwah Golf Dispersion Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <span class="brand-mark" aria-hidden="true">⛳</span>
+        <div class="header-titles">
+          <h1 class="app-title">Beerwah Dispersion</h1>
+          <span id="header-subtitle" class="app-subtitle">Beerwah Golf Club • Par 72</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btn-theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle Daylight / Dark Mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main id="main-content" class="main-content" role="main">
+      <!-- Views rendered dynamically by js/app.js -->
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-btn active" data-tab="round" type="button">
+        <span class="nav-icon" aria-hidden="true">🏌️</span>
+        <span class="nav-label">Round</span>
+      </button>
+      <button class="nav-btn" data-tab="analytics" type="button">
+        <span class="nav-icon" aria-hidden="true">📊</span>
+        <span class="nav-label">Analytics</span>
+      </button>
+      <button class="nav-btn" data-tab="history" type="button">
+        <span class="nav-icon" aria-hidden="true">📋</span>
+        <span class="nav-label">History</span>
+      </button>
+      <button class="nav-btn" data-tab="setup" type="button">
+        <span class="nav-icon" aria-hidden="true">⚙️</span>
+        <span class="nav-label">Bag &amp; Setup</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
